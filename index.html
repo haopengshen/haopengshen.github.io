@@ -50,7 +50,7 @@
     ol { padding-left: 1.5em; margin: 10px 0 36px }
     li { padding-left: .3em; margin-bottom: 5px }
     li::marker { color: #17695f }
-    .cv { margin-left: 18px; white-space: nowrap }
+    .contacts { display: flex; flex-wrap: wrap; gap: 6px 18px; max-width: 71% }
     section { border-top: 1px solid #bccac6; display: grid; grid-template-columns: 24% 1fr; padding: 28px 0 34px }
     h2 { font-size: 24px; color: #17695f }
     h3 { font-size: 21px; margin-bottom: 6px }
@@ -62,7 +62,7 @@
       h2 { margin-bottom: 20px }
       h1 span { display: block; margin-top: 8px; font-size: 21px }
       .bio { font-size: 19px; margin: 26px 0 12px }
-      .cv { display: block; margin: 6px 0 0 }
+      .contacts { max-width: 100% }
     }
   </style>
 </head>
@@ -71,8 +71,11 @@
   <header>
     <h1>Haopeng Shen <span lang="zh">沈浩鹏</span></h1>
     <p>Associate Research Fellow<br>School of Business, Nanjing University</p>
-    <a href="mailto:hpshen1986@hotmail.com">hpshen1986@hotmail.com</a>
-    <a class="cv" href="Haopeng_Shen_CV.pdf">CV (PDF)</a>
+    <div class="contacts">
+      <a href="mailto:hpshen1986@hotmail.com">hpshen1986@hotmail.com</a>
+      <a href="Haopeng_Shen_CV.pdf">CV (PDF)</a>
+      <a href="Haopeng_Shen_Teaching_Evaluations.pdf">Teaching Evaluations (PDF)</a>
+    </div>
     <svg viewBox="0 0 220 130" fill="none" aria-hidden="true">
       <path d="M5 108L214 26" stroke="#ab8150" stroke-dasharray="4 5"/>
       <path d="M5 108C37 108 38 40 71 58S105 114 136 66S164 6 189 21Q201 30 214 26" stroke="#206c64" stroke-width="2"/>
